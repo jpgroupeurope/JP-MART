@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12402720866568",
+ "handle": "dabur-pasta-do-zebow-aloes-100-ml",
+ "locale": "en",
+ "fields": {
+  "meta_description": {
+   "source": "Dabur pasta do zębów z aloesem 100 ml – łagodny, odświeżający smak i ajurwedyjska receptura z aloesem. Codzienna pielęgnacja jamy ustnej.",
+   "digest": "fa7f7c8a9bf061228f9a82c0574e88db01cd98b0179cfd0e766b451b19256d10",
+   "existing": "Dabur toothpaste with aloe vera 100 ml – mild, refreshing taste and an Ayurvedic recipe for everyday oral care. Shipped from Poland across Europe.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

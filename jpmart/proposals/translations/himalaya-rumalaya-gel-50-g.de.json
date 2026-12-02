@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12236895289608",
+ "handle": "himalaya-rumalaya-gel-50-g",
+ "locale": "de",
+ "fields": {
+  "body_html": {
+   "source": "<p><strong>Himalaya Rumalaya Gel 50 g</strong> to żel marki <strong>Himalaya</strong> do stosowania zewnętrznego, na bazie składników ziołowych, do wmasowywania w skórę w okolicach mięśni i stawów.</p><h2>Najważniejsze cechy</h2><ul>\n<li>\n<strong>Ziołowa formuła</strong> marki Himalaya.</li>\n<li>\n<strong>Lekka żelowa konsystencja</strong> – szybko się wchłania.</li>\n<li>\n<strong>50 g</strong> – poręczna tubka.</li>\n</ul><h2>Jak stosować?</h2><p>Wyłącznie zewnętrznie, na nieuszkodzoną skórę. Nałóż cienką warstwę i delikatnie wmasuj. Unikaj kontaktu z oczami i błonami śluzowymi. Nie stosować u dzieci oraz u kobiet w ciąży i karmiących piersią. W razie wątpliwości skonsultuj się z lekarzem lub farmaceutą.</p><h2>Najczęstsze pytania</h2><h3>Czym różni się żel od balsamu Rumalaya?</h3><p>Żel ma lżejszą konsystencję i szybko się wchłania, a <a href=\"/products/himalaya-pain-balm-45-g\">balsam Rumalaya</a> jest gęstszy.</p><h3>Gdzie znajdę inne produkty Himalaya?</h3><p>W kategorii <a href=\"/collections/himalaya\">Himalaya</a>.</p>",
+   "digest": "529916535514a84af47ea029dd9d687552d783e3c66e6daf6b88788b501eeb97",
+   "existing": "<p>Himalaya Rumalaya Gel (50 g) – ein Gel auf pflanzlicher Basis zur äußerlichen Anwendung, zum Einmassieren in die Haut im Bereich von Muskeln und Gelenken.</p><ul><li>Packung 50 g</li><li>Leichte Gel-Textur</li><li>Pflanzliche Formel von Himalaya</li></ul><p><strong>Anwendung:</strong> nur äußerlich, auf unverletzter Haut. Kontakt mit Augen und Schleimhäuten vermeiden. Nicht für Kinder sowie Schwangere und Stillende. Bei Unsicherheit Arzt oder Apotheker fragen.</p>",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

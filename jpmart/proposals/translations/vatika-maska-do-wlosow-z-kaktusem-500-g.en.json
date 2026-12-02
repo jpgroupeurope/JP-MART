@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12402721554696",
+ "handle": "vatika-maska-do-wlosow-z-kaktusem-500-g",
+ "locale": "en",
+ "fields": {
+  "meta_description": {
+   "source": "Vatika maska do włosów z kaktusem 500 g – kremowa maska z ekstraktem z kaktusa do pielęgnacji osłabionych włosów. Duży słoik.",
+   "digest": "dbfd444aaa24edf0f3dbc988e2c358c503fe790d62cef37e25cc7928b93119b9",
+   "existing": "Vatika hair mask with cactus 500 g – creamy mask with cactus extract for weak, brittle hair. Large jar. Shipped from Poland across Europe.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "resourceId": "gid://shopify/Product/12402721816840",
+ "handle": "vatika-szampon-migdalowy-400-ml",
+ "locale": "en",
+ "fields": {
+  "meta_title": {
+   "source": "Vatika Szampon Migdałowy 400 ml – ze Słodkimi Migdałami",
+   "digest": "2b62a984cd44f6775d8843acd1a49f4b5941ac6a5664ff45a896295c0c378233",
+   "existing": "Vatika Almond Shampoo 400 ml – Sweet Almond | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_description": {
+   "source": "Vatika szampon migdałowy 400 ml – delikatny szampon z olejem ze słodkich migdałów dla miękkich, gładkich włosów. Indyjska marka Vatika.",
+   "digest": "f4af2eec9e268854284a66550a8b71cf0748a2c596c407747fdc56c699e6c7ee",
+   "existing": "Vatika almond shampoo 400 ml – gentle shampoo with sweet almond oil for soft, smooth hair. Indian brand Vatika. Shipped from Poland across Europe.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

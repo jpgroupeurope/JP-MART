@@ -1,0 +1,23 @@
+{
+ "resourceId": "gid://shopify/Product/12402721751304",
+ "handle": "vatika-szampon-rozmarynowy-425-ml",
+ "locale": "de",
+ "fields": {
+  "body_html": {
+   "source": "<p><strong>Vatika szampon rozmarynowy 425 ml</strong> to szampon z <strong>ekstraktem z rozmarynu</strong> marki <strong>Vatika</strong> (Dabur). Rozmaryn to jeden z najpopularniejszych składników w pielęgnacji włosów – szampon dokładnie myje skórę głowy i pozostawia <strong>świeży, ziołowy zapach</strong>.</p><h2>Dlaczego szampon z rozmarynem?</h2><ul>\n<li>\n<strong>Rozmaryn</strong> – zioło cenione w kosmetyce do pielęgnacji skóry głowy.</li>\n<li>\n<strong>Uczucie świeżości</strong> i czystości skóry głowy.</li>\n<li>\n<strong>Do codziennego mycia</strong> włosów każdego rodzaju.</li>\n<li>\n<strong>425 ml</strong> – duża, wydajna butelka.</li>\n</ul><h2>Jak stosować?</h2><p>Nanieś szampon na mokre włosy, wmasuj w skórę głowy do uzyskania piany i dokładnie spłucz. W razie potrzeby powtórz. Unikaj kontaktu z oczami. Pełny skład znajdziesz na opakowaniu.</p><h2>Rytuał pielęgnacji</h2><p>Przed myciem warto naolejować włosy, np. olejkiem <a href=\"/products/dabur-vatika-coconut-hair-oil-200-ml\">Vatika kokosowym</a> – zobacz <a href=\"/blogs/news/olejowanie-wlosow-jak-olejowac-poradnik\">jak olejować włosy</a>. Inne szampony: <a href=\"/products/vatika-szampon-arganowy-400-ml\">arganowy</a> i <a href=\"/products/vatika-szampon-migdalowy-400-ml\">migdałowy</a>.</p><h2>Najczęstsze pytania</h2><h3>Czy szampon rozmarynowy nadaje się do codziennego mycia?</h3><p>Tak, jest przeznaczony do regularnego stosowania.</p><h3>Gdzie znajdę inne kosmetyki do włosów?</h3><p>W kategorii <a href=\"/collections/hair-care\">pielęgnacja włosów</a> i w <a href=\"/blogs/news/indyjskie-kosmetyki-do-wlosow-co-wybrac\">naszym przewodniku</a>.</p>",
+   "digest": "6b80922ff8723a9b7e68193fa5a8a1b20abb2fec1f957f15e30132316428d31f",
+   "existing": "<p><strong>Vatika Rosmarin Shampoo 425 ml</strong> ist ein Shampoo mit <strong>Rosmarinextrakt</strong> von <strong>Vatika</strong> (Dabur). Rosmarin gehört zu den beliebtesten Haarpflege-Zutaten – das Shampoo reinigt die Kopfhaut gründlich und hinterlässt einen <strong>frischen Kräuterduft</strong>.</p><h2>Warum Rosmarin?</h2><ul><li><strong>Rosmarin</strong> – in der Kopfhautpflege geschätztes Kraut.</li><li><strong>Frisches, sauberes Kopfhautgefühl</strong>.</li><li><strong>Für die tägliche Wäsche</strong> aller Haartypen.</li><li><strong>425 ml</strong> – große, ergiebige Flasche.</li></ul><h2>Anwendung</h2><p>Auf das nasse Haar auftragen, in die Kopfhaut einmassieren, aufschäumen und gründlich ausspülen. Bei Bedarf wiederholen. Kontakt mit den Augen vermeiden. Vollständige Inhaltsstoffe siehe Verpackung.</p><p>Alle <a href=\"/collections/hair-care\">Haarpflege</a>-Produkte.</p>",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_description": {
+   "source": "Vatika szampon rozmarynowy 425 ml – szampon z ekstraktem z rozmarynu do pielęgnacji włosów i skóry głowy. Świeży, ziołowy zapach.",
+   "digest": "a88edf7877a12b17405a7a314a8e5df6829cb209a5d5946cd149ef3221f9a78d",
+   "existing": "Vatika Rosmarin Shampoo 425 ml – Shampoo mit Rosmarinextrakt für Haar- und Kopfhautpflege. Frischer Kräuterduft. Versand in ganz Europa.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

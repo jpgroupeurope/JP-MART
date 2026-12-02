@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12213952413960",
+ "handle": "dabur-vatika-coconut-hair-oil-200-ml",
+ "locale": "en",
+ "fields": {
+  "meta_title": {
+   "source": "Vatika Olejek Kokosowy do Włosów 200 ml – Olejowanie",
+   "digest": "b2ef096780cd8a63bd8445ef6d4d7d6b77fba43042c1370e02b1a47cdc2c9604",
+   "existing": "Dabur Vatika Coconut Hair Oil 200 ml | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

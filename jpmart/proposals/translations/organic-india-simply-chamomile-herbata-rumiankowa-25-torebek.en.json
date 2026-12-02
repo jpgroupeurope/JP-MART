@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12310465872136",
+ "handle": "organic-india-simply-chamomile-herbata-rumiankowa-25-torebek",
+ "locale": "en",
+ "fields": {
+  "meta_title": {
+   "source": "Organic India Simply Chamomile – Herbata Rumiankowa 25 szt.",
+   "digest": "91838ef1a9cbf7da486d76b2088a7b66fece7837f2bd21cc3189f1f2d073411e",
+   "existing": "Organic India Simply Chamomile Tea – 25 Bags | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

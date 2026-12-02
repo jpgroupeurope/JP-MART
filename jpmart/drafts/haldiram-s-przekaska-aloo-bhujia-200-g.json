@@ -1,0 +1,83 @@
+{
+ "slug": "haldiram-s-przekaska-aloo-bhujia-200-g",
+ "status": "DRAFT",
+ "source_candidate": {
+  "_test": "SAMPLE ONLY - never created in Shopify",
+  "brand": "Haldiram's",
+  "name_pl": "Przekąska Aloo Bhujia",
+  "product_type": "Przekąski",
+  "size": "200 g",
+  "sources": [
+   "sample input for automation test; ingredients/GTIN/origin intentionally NOT provided"
+  ],
+  "keywords": [
+   "aloo bhujia",
+   "indyjskie przekąski",
+   "haldiram's"
+  ]
+ },
+ "title": "Haldiram's Przekąska Aloo Bhujia 200 g",
+ "seo_title": "Haldiram's Przekąska Aloo Bhujia 200 g | JP MART",
+ "meta_description": "Haldiram's Przekąska Aloo Bhujia 200 g – oryginalny produkt marki Haldiram's. Wysyłka w Polsce, darmowa dostawa od 99 zł.",
+ "body_html": "<p><strong>Haldiram's Przekąska Aloo Bhujia</strong> – 200 g.</p><h2>Najważniejsze cechy</h2><ul><li><strong>200 g</strong></li><li>Oryginalny produkt marki Haldiram's.</li></ul><p>Pełny skład znajdziesz na opakowaniu.</p>",
+ "tags": [
+  "haldiram's",
+  "Przekąski",
+  "200g",
+  "aloo bhujia",
+  "indyjskie przekąski"
+ ],
+ "vendor": "Haldiram's",
+ "product_type": "Przekąski",
+ "variant": {
+  "sku": null,
+  "barcode": null,
+  "price": null
+ },
+ "image_alt": [
+  "Haldiram's Przekąska Aloo Bhujia 200 g – opakowanie, przód",
+  "Haldiram's Przekąska Aloo Bhujia 200 g – tył opakowania ze składem i informacjami"
+ ],
+ "google_shopping": {
+  "title": "Haldiram's Przekąska Aloo Bhujia 200 g",
+  "brand": "Haldiram's",
+  "gtin": null,
+  "mpn": null,
+  "condition": "new",
+  "availability": "in_stock (only when inventory is set by owner)",
+  "google_product_category": null,
+  "product_type": "Przekąski",
+  "identifier_exists": false,
+  "size": "200 g",
+  "country_of_origin": null
+ },
+ "missing_data": [
+  "gtin",
+  "sku",
+  "price",
+  "origin",
+  "ingredients",
+  "manufacturer"
+ ],
+ "translations": {
+  "en": {
+   "title": "Haldiram's Aloo Bhujia Snack 200 g",
+   "meta_title": "Haldiram's Aloo Bhujia Snack 200 g | JP MART",
+   "meta_description": "Haldiram's Aloo Bhujia Snack 200 g – original Haldiram's product. Shipping within Poland, free delivery over PLN 99.",
+   "body_html": "<p><strong>Haldiram's Aloo Bhujia Snack</strong> – 200 g.</p><h2>Key features</h2><ul><li><strong>200 g</strong></li><li>Original Haldiram's product.</li></ul><p>See the packaging for the full ingredient list.</p>"
+  },
+  "de": {
+   "title": "Haldiram's Aloo Bhujia Snack 200 g",
+   "meta_title": "Haldiram's Aloo Bhujia Snack 200 g | JP MART",
+   "meta_description": "Haldiram's Aloo Bhujia Snack 200 g – Originalprodukt von Haldiram's. Versand in Polen, Gratisversand ab 99 PLN.",
+   "body_html": "<p><strong>Haldiram's Aloo Bhujia Snack</strong> – 200 g.</p><h2>Wichtigste Merkmale</h2><ul><li><strong>200 g</strong></li><li>Originalprodukt von Haldiram's.</li></ul><p>Die vollständige Zutatenliste finden Sie auf der Verpackung.</p>"
+  }
+ },
+ "needs_owner_approval": [
+  "price",
+  "vat",
+  "inventory",
+  "barcode",
+  "publish"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12500573913352",
+ "handle": "vatika-maska-do-wlosow-z-czosnkiem",
+ "locale": "en",
+ "fields": {
+  "meta_description": {
+   "source": "Vatika maska do włosów z czosnkiem – kremowa maska do intensywnej regeneracji włosów osłabionych. Indyjska marka Vatika (Dabur).",
+   "digest": "6b15d3599b04ed61d7aac750aa71667e5ff2babb4c9c98a166bd42a7c6a9f015",
+   "existing": "Vatika garlic hair mask – creamy mask for intense repair of weak hair. Indian brand Vatika (Dabur). Shipped from Poland across Europe.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

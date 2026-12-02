@@ -1,0 +1,39 @@
+{
+ "resourceId": "gid://shopify/Product/12348944646408",
+ "handle": "vatika-szampon-z-kaktusem-400-ml",
+ "locale": "de",
+ "fields": {
+  "title": {
+   "source": "Dabur Vatika Szampon do Włosów z Kaktusem 400 ml – Wzmacniający",
+   "digest": "f95ce8e49eb3f03727288309355293a19e7e60fe8f449c2b65f1c11a4e1c695f",
+   "existing": null,
+   "status": "missing",
+   "proposed": null,
+   "approved": false
+  },
+  "body_html": {
+   "source": "<p>Dabur Vatika Wild Cactus to szampon do włosów w butelce 400 ml, przeznaczony do pielęgnacji włosów osłabionych i łamliwych. Według opisu producenta formuła zawiera ekstrakty z kaktusa i czosnku.</p>\n<h2>Dla kogo jest ten szampon?</h2>\n<ul>\n<li>dla osób szukających szamponu do włosów osłabionych i łamliwych,</li>\n<li>dla fanów linii Dabur Vatika, którzy cenią pielęgnację inspirowaną roślinnymi składnikami,</li>\n<li>do regularnego mycia włosów i skóry głowy.</li>\n</ul>\n<h2>Sposób użycia</h2>\n<p>Nałożyć na mokre włosy i skórę głowy, wymasować, dokładnie spłukać. W razie potrzeby powtórzyć. Unikać kontaktu z oczami; w razie zetknięcia przemyć dużą ilością wody.</p>\n<h2>Dane produktu</h2>\n<ul>\n<li>Marka: Dabur Vatika</li>\n<li>Produkt: szampon do włosów z kaktusem (Wild Cactus Shampoo)</li>\n<li>Pojemność: 400 ml</li>\n<li>EAN: 5022496001649</li>\n</ul>\n<h2>Najczęstsze pytania</h2>\n<p><strong>Czy ten szampon zapobiega wypadaniu włosów?</strong><br>To kosmetyk do codziennej pielęgnacji włosów, a nie produkt leczniczy. Nie obiecujemy zatrzymania wypadania włosów; przy nasilonym wypadaniu warto skonsultować się z lekarzem lub trychologiem.</p>\n<p><strong>Gdzie znajdę pełny skład (INCI)?</strong><br>Pełny skład znajduje się na etykiecie opakowania. Przed użyciem sprawdź go, zwłaszcza jeśli masz alergie.</p>",
+   "digest": "e2e10e81e26421bc2c76040d876ce10840e52f791eb0c72122cc285d6b532ff9",
+   "existing": null,
+   "status": "missing",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_title": {
+   "source": "Dabur Vatika Szampon z Kaktusem 400 ml | JP MART",
+   "digest": "236d89cb5b91c12ac9e25487ef9bfe3d85291e759541d2b8c7059245c57b0031",
+   "existing": null,
+   "status": "missing",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_description": {
+   "source": "Szampon do włosów z kaktusem Dabur Vatika 400 ml – dla włosów osłabionych i łamliwych. Kup online w JP MART z wysyłką w Polsce.",
+   "digest": "f1e840092cda81a3c612dc667a9e17e1b6089b9e9b808e67e0820ff36e047739",
+   "existing": null,
+   "status": "missing",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

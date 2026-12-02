@@ -1,0 +1,25 @@
+{
+  "store": "jpmart.eu",
+  "currency": "PLN",
+  "primary_locale": "pl",
+  "live_locales": ["pl", "de", "en"],
+  "required_translation_locales": ["de", "en"],
+  "planned_locales": ["fr", "nl", "it", "es"],
+  "locale_market_map": {
+    "de": ["DE", "AT", "CH"],
+    "en": ["IE", "EU-fallback"],
+    "fr": ["FR", "BE-fr", "LU"],
+    "nl": ["NL", "BE-nl"],
+    "it": ["IT"],
+    "es": ["ES"]
+  },
+  "translatable_keys": ["title", "body_html", "meta_title", "meta_description"],
+  "limits": {
+    "title_max": 70,
+    "seo_title_min": 30, "seo_title_max": 60,
+    "meta_desc_min": 70, "meta_desc_max": 160,
+    "min_description_words": 40
+  },
+  "weak_alt_patterns": ["zdjęcie \\d+", "image \\d+", "^$"],
+  "never_change_without_approval": ["price", "compare_at_price", "vat", "tax", "inventory", "barcode", "status_active", "live_listing"]
+}

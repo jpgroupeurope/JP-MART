@@ -1,0 +1,23 @@
+{
+ "resourceId": "gid://shopify/Product/12500574667016",
+ "handle": "vatika-szampon-z-oliwa-z-oliwek-multivitamin-400-ml",
+ "locale": "en",
+ "fields": {
+  "meta_title": {
+   "source": "Vatika Szampon z Oliwą z Oliwek 400 ml – Wygładzający",
+   "digest": "d788e7185dc4a5ed99e34a6cba600b6cd162577d8fd55129b69592478e74d2e7",
+   "existing": "Vatika Olive Shampoo 400 ml – Smoothing | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_description": {
+   "source": "Vatika szampon wygładzający z oliwą z oliwek Multivitamin+ 400 ml – dla gładkich, lśniących włosów. Indyjska marka Vatika.",
+   "digest": "a15a5da0c8380c17c6dc94c297becebe8d692de5203dd63c1515d09793e75ae4",
+   "existing": "Vatika smoothing shampoo with olive oil Multivitamin+ 400 ml – for smooth, shiny hair. Indian brand Vatika. Shipped from Poland across Europe.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "resourceId": "gid://shopify/Product/12218575651080",
+ "handle": "link-natural-samahan-herbal-tea-10-25-100-sachets",
+ "locale": "de",
+ "fields": {
+  "title": {
+   "source": "Samahan Link Natural – Ajurwedyjska Herbata Ziołowa ze Sri Lanki",
+   "digest": "89f856736db7c37d8a029b895cdb31901abeefdb0e66dc9750e008715dbd131a",
+   "existing": "Samahan Link Natural Kräutertee – 10 / 25 / 100 Beutel",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  },
+  "body_html": {
+   "source": "<p><strong>Samahan Link Natural</strong> to tradycyjny ajurwedyjski napar ziołowy ze Sri Lanki, oparty na mieszance 14 ziół i przypraw, m.in. czarnego pieprzu, pieprzu długiego, kminu, imbiru, kolendry i lukrecji. Pakowany w wygodne saszetki jednorazowe.</p><ul>\n<li>Tradycyjny ajurwedyjski napar ziołowy</li>\n<li>Mieszanka 14 ziół i przypraw</li>\n<li>Saszetki 4 g – 10, 25 lub 100 sztuk</li>\n<li>Kraj pochodzenia: Sri Lanka</li>\n</ul><h2>Jak przygotować?</h2><p>Rozpuść jedną saszetkę w filiżance gorącej wody i dobrze wymieszaj.</p><h2>Skład</h2><p>Pieprz czarny (Piper nigrum), pieprz długi (Piper longum), kmin rzymski (Cuminum cyminum), imbir (Zingiber officinale), Solanum xanthocarpum, Premna herbacea, galangal (Alpinia galanga), Hedyotis herbacea, Evolvulus alsinoides, kmin indyjski, kolendra (Coriandrum sativum), Coscinium fenestratum, lukrecja (Glycyrrhiza glabra), Adhatoda vasica, cukier trzcinowy.</p><h2>Najczęstsze pytania</h2><h3>Co to jest Samahan?</h3><p>To tradycyjny ajurwedyjski napar ziołowy ze Sri Lanki – wersja Link Natural to mieszanka 14 ziół i przypraw w saszetkach.</p><h3>Dla kogo nie?</h3><p>Kobiety w ciąży i karmiące oraz osoby przyjmujące leki powinny przed użyciem skonsultować się z lekarzem. Pełny skład znajdziesz na opakowaniu.</p><p>Więcej: <a href=\"/blogs/news/samahan-co-to-jest-jak-przygotowac\">Samahan – co to jest i jak przygotować</a>. Zobacz też: <a href=\"/collections/herbaty\">herbaty ajurwedyjskie i Tulsi</a>.</p>",
+   "digest": "d624c8c6964143057aeda5002bf14e187b8e4f10ed78f0b55564463fb0590c70",
+   "existing": "<p><strong>Samahan Link Natural</strong> ist ein traditionelles ayurvedisches Kräutergetränk aus Sri Lanka auf Basis einer Mischung aus 14 Kräutern und Gewürzen, u. a. schwarzer Pfeffer, Langer Pfeffer, Kreuzkümmel, Ingwer, Koriander und Süßholz. In praktischen Einzelportionsbeuteln.</p><ul><li>Traditionelles ayurvedisches Kräutergetränk</li><li>Mischung aus 14 Kräutern und Gewürzen</li><li>Beutel à 4 g – 10, 25 oder 100 Stück</li><li>Herkunftsland: Sri Lanka</li></ul><h2>Zubereitung</h2><p>Einen Beutel in einer Tasse heißem Wasser auflösen und gut umrühren.</p><h2>Zutaten</h2><p>Schwarzer Pfeffer (Piper nigrum), Langer Pfeffer (Piper longum), Kreuzkümmel (Cuminum cyminum), Ingwer (Zingiber officinale), Solanum xanthocarpum, Premna herbacea, Galgant (Alpinia galanga), Hedyotis herbacea, Evolvulus alsinoides, indischer Kümmel, Koriander (Coriandrum sativum), Coscinium fenestratum, Süßholz (Glycyrrhiza glabra), Adhatoda vasica, Rohrzucker.</p><p>Siehe auch: <a href=\"/collections/herbaty\">ayurvedische Tees und Tulsi</a>.</p>",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_title": {
+   "source": "Samahan – Herbata Ziołowa ze Sri Lanki, Link Natural",
+   "digest": "a08acd5db522cacb3d5cdb4bfb56484e6a300d2dde1d4df924eaddfbd2159335",
+   "existing": "Samahan Link Natural Kräutertee 10/25/100 Beutel | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_description": {
+   "source": "Samahan Link Natural – tradycyjny ajurwedyjski napar ze Sri Lanki, mieszanka 14 ziół i przypraw. Saszetki 4 g. Wysyłka w całej Polsce.",
+   "digest": "b7f11ee90d2b217cfba7f6c19273d4cb6ba325a1596f3c7ce865418ae0fd7428",
+   "existing": "Link Natural Samahan – traditioneller ayurvedischer Kräutertee aus Sri Lanka mit 14 Kräutern. Packungen mit 10, 25 und 100 Beuteln. EU-Versand.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

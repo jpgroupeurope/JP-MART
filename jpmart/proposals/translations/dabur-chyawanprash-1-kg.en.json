@@ -1,0 +1,23 @@
+{
+ "resourceId": "gid://shopify/Product/12243327484168",
+ "handle": "dabur-chyawanprash-1-kg",
+ "locale": "en",
+ "fields": {
+  "meta_title": {
+   "source": "Chyawanprash Dabur 1 kg – Oryginalny z Indii | JP MART",
+   "digest": "5d42793dfb727bea7c89af127ad8fe9eb8d169b3f079bbe1287aa7567ffae03c",
+   "existing": "Dabur Chyawanprash 1 kg – Ayurvedic Paste with Amla | JP MART",
+   "status": "outdated",
+   "proposed": "Dabur Chyawanprash 1 kg – Original from India | JP MART",
+   "approved": false
+  },
+  "meta_description": {
+   "source": "Dabur Chyawanprash 1 kg – ajurwedyjska pasta z amlą i ponad 40 ziołami. Skład, jak stosować. Darmowa dostawa od 99 zł.",
+   "digest": "70970a6f19c622b698c0abdbed1720dc37df2389fa688d637d11ca6727799c6a",
+   "existing": "Original Dabur Chyawanprash (Chyavanprash) 1 kg – traditional Ayurvedic paste with amla and 40+ herbs. Ingredients, how to use, delivery across Europe.",
+   "status": "outdated",
+   "proposed": "Dabur Chyawanprash 1 kg – ayurvedic paste with amla and 40+ herbs. Ingredients, how to use, PLN 59.99. Free delivery over PLN 99.",
+   "approved": false
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12226093809928",
+ "handle": "bajaj-almond-drops-hair-oil-190-ml",
+ "locale": "en",
+ "fields": {
+  "body_html": {
+   "source": "<p><strong>Bajaj Almond Drops Olejek do Włosów 190 ml</strong> to lekki indyjski olejek z dodatkiem <strong>oleju migdałowego</strong> do regularnej pielęgnacji włosów. Pomaga zmiękczać włosy i ułatwia ich układanie, bez uczucia obciążenia.</p><h2>Dlaczego Bajaj Almond Drops?</h2><ul>\n<li>\n<strong>Lekka formuła</strong> – nie obciąża włosów.</li>\n<li>\n<strong>Z olejem migdałowym</strong> – klasyczny składnik pielęgnacji włosów w Indiach.</li>\n<li>\n<strong>Do masażu skóry głowy</strong> i olejowania przed myciem.</li>\n<li>\n<strong>190 ml</strong>, marka Bajaj.</li>\n</ul><h2>Jak stosować?</h2><p>Nałóż odpowiednią ilość na skórę głowy i włosy, delikatnie wmasuj opuszkami palców i rozprowadź na długości. Stosuj zgodnie z zaleceniami na opakowaniu. Tylko do użytku zewnętrznego.</p><h2>Najczęstsze pytania</h2><h3>Czy trzeba zmywać olejek?</h3><p>Bajaj Almond Drops jest lekki i można go stosować przed myciem lub zostawić na włosach w niewielkiej ilości – sprawdź zalecenia na opakowaniu.</p><h3>Jest też większa butelka?</h3><p>Tak: <a href=\"/products/bajaj-almond-drops-hair-oil-285-ml\">Bajaj Almond Drops 285 ml</a>.</p><p>Zobacz też: <a href=\"/collections/olejki-do-wlosow\">olejki do włosów</a>.</p>",
+   "digest": "20696b27b3080ea5be9518aaa8173b2913ca506b882902952a181cdaa35fcbc8",
+   "existing": "<p><strong>Bajaj Almond Drops Hair Oil 190 ml</strong> is a light oil with almond oil for regular hair care. It helps soften hair and makes styling easier, without a heavy feel.</p><ul><li>Light oil for regular use</li><li>With almond oil</li><li>For scalp and hair massage</li><li>Can be used before washing</li><li>Volume: 190 ml, brand Bajaj</li></ul><h2>How to use</h2><p>Apply a suitable amount to the scalp and hair, massage gently with your fingertips and spread along the length. Use as directed on the packaging.</p><p>For external use only. See also: <a href=\"/collections/olejki-do-wlosow\">hair oils</a>.</p>",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

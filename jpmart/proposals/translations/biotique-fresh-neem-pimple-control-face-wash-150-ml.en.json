@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12226129985800",
+ "handle": "biotique-fresh-neem-pimple-control-face-wash-150-ml",
+ "locale": "en",
+ "fields": {
+  "body_html": {
+   "source": "<p><strong>Biotique Fresh Neem Żel do Mycia Twarzy 150 ml</strong> to ajurwedyjski żel do codziennego oczyszczania skóry z <strong>neem</strong>, ashwagandhą i galangalem. Pomaga oczyścić skórę, usunąć makijaż i zanieczyszczenia.</p><h2>Dlaczego Biotique Fresh Neem?</h2><ul>\n<li>\n<strong>Neem</strong> – klasyczny składnik ajurwedyjskiej pielęgnacji skóry.</li>\n<li>\n<strong>Dla skóry skłonnej do niedoskonałości</strong>.</li>\n<li>\n<strong>Dla wszystkich typów skóry</strong>.</li>\n<li>\n<strong>150 ml</strong>.</li>\n</ul><h2>Jak stosować?</h2><p>Nałóż odpowiednią ilość żelu na wilgotną skórę twarzy, delikatnie wmasuj i dokładnie spłucz wodą. Unikaj okolic oczu. Tylko do użytku zewnętrznego. Aktualny skład i ostrzeżenia sprawdź na opakowaniu.</p><h2>Najczęstsze pytania</h2><h3>Czy można stosować codziennie?</h3><p>Tak, żel jest przeznaczony do codziennego oczyszczania, rano i wieczorem.</p><h3>Czy usuwa makijaż?</h3><p>Pomaga usunąć lekki makijaż. Przy wodoodpornym makijażu najpierw użyj płynu do demakijażu.</p><p>Zobacz też: <a href=\"/collections/face-care\">pielęgnacja twarzy</a>.</p>",
+   "digest": "c921aba499d3287501011ebb3a6475c3ae08578826edccad6eb386bdb619529f",
+   "existing": "<p><strong>Biotique Fresh Neem Face Wash 150 ml</strong> is an Ayurvedic gel for daily skin cleansing with neem, ashwagandha and galangal, for all skin types. It helps cleanse the skin, remove make-up and impurities and refine the look of pores.</p><ul><li>For blemish-prone skin</li><li>Helps cleanse the skin and remove make-up</li><li>For all skin types</li><li>Volume: 150 ml</li></ul><h2>How to use</h2><p>Apply a suitable amount of gel to damp facial skin, massage gently and rinse thoroughly with water.</p><p>For external use only. Check current ingredients and warnings on the packaging. See also: <a href=\"/collections/face-care\">face care</a>.</p>",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

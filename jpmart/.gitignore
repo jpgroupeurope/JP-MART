@@ -1,0 +1,3 @@
+data/snapshot/raw_*.json
+__pycache__/
+jpmart/data/intake/

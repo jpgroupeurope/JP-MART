@@ -1,0 +1,23 @@
+{
+ "resourceId": "gid://shopify/Product/12402720801032",
+ "handle": "dabur-red-pasta-do-zebow-100-ml",
+ "locale": "de",
+ "fields": {
+  "meta_title": {
+   "source": "Dabur Red Pasta do Zębów 100 ml – Ziołowa, Korzenna",
+   "digest": "8bf01df4313afcd9aec4c157ad3af083e0cc6bce16ce9aeda4618ac3c9be4ef4",
+   "existing": "Dabur Red Zahnpasta 100 ml – Ayurvedische Kräuter | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_description": {
+   "source": "Dabur Red 100 ml – ajurwedyjska ziołowa pasta do zębów o wyrazistym, korzennym smaku goździka, imbiru i pieprzu. Mniejsza tubka na próbę.",
+   "digest": "d2a2a30252882824cea11db0b337f9f13dc667ef72a78e9fbb49099851e10cf2",
+   "existing": "Dabur Red 100 ml – ayurvedische Kräuterzahnpasta mit kräftig-würzigem Geschmack von Nelke, Ingwer und schwarzem Pfeffer. Kleine Tube zum Testen. Versand in ganz Europa.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

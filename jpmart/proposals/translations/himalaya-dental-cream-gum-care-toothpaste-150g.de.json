@@ -1,0 +1,23 @@
+{
+ "resourceId": "gid://shopify/Product/12212860223752",
+ "handle": "himalaya-dental-cream-gum-care-toothpaste-150g",
+ "locale": "de",
+ "fields": {
+  "body_html": {
+   "source": "<p><strong>Himalaya Gum Care 150 g</strong> to ziołowa pasta do zębów marki <strong>Himalaya</strong>, stworzona z myślą o codziennej pielęgnacji <strong>dziąseł</strong>. Formuła z <strong>13 ziołami</strong> nawiązuje do ajurwedyjskiej tradycji <em>Danta Swasthya</em> (zdrowie zębów).</p><h2>Dlaczego Himalaya Gum Care?</h2><ul>\n<li>\n<strong>13 ziół</strong> – ajurwedyjska receptura do pielęgnacji jamy ustnej.</li>\n<li>\n<strong>Pielęgnacja dziąseł</strong> przy codziennym myciu zębów.</li>\n<li>\n<strong>Świeży oddech</strong> i uczucie czystości.</li>\n<li>\n<strong>150 g</strong> – duża tubka.</li>\n</ul><h2>Jak stosować?</h2><p>Nałóż niewielką ilość pasty na szczoteczkę, szczotkuj zęby i dziąsła 2–3 minuty, wypłucz usta. Stosuj zgodnie z opakowaniem. Nie połykać. Przechowywać w miejscu niedostępnym dla dzieci. Pełny skład na opakowaniu.</p><h2>Najczęstsze pytania</h2><h3>Dla kogo jest ta pasta?</h3><p>Dla osób, które szukają ziołowej pasty do codziennej pielęgnacji zębów i dziąseł. Jeśli masz problemy z dziąsłami, skonsultuj się ze stomatologiem.</p><h3>Czy mogę stosować ją codziennie?</h3><p>Tak, jest przeznaczona do codziennego mycia zębów, 2 razy dziennie.</p><p>Zobacz też: <a href=\"/collections/oral-care\">ziołowe pasty do zębów</a> oraz <a href=\"/collections/himalaya\">produkty Himalaya</a>.</p>",
+   "digest": "c29387193ae590add4982ac780d8dcc2f84d6e793cf9cd18fa9a10ec21bd574b",
+   "existing": "<p><strong>Himalaya Gum Care – ayurvedische Zahnpasta für gesundes Zahnfleisch, 150 g</strong></p><p>Himalaya Dental Cream Gum Care verbindet das alte Wissen des Ayurveda mit moderner Mundpflege. Die Rezeptur mit <strong>13 ayurvedischen Kräutern</strong> folgt der Tradition von <em>Danta Swasthya</em> (Zahngesundheit) – für gesundes Zahnfleisch und ein selbstbewusstes Lächeln.</p><p><strong>Die wichtigsten Vorteile:</strong></p><ul><li><strong>13 Kräuter</strong> – eine bewährte ayurvedische Rezeptur für umfassende Mundpflege</li><li><strong>Unterstützt gesundes Zahnfleisch</strong> – hilft, Zahnfleischbluten zu verringern</li><li><strong>Frischer Atem</strong> den ganzen Tag</li><li><strong>Schonend zum Zahnschmelz</strong> – für die tägliche Anwendung</li></ul><p><strong>Ideal für:</strong> Menschen mit empfindlichem oder blutendem Zahnfleisch, die eine pflanzliche Alternative zur normalen Zahnpasta suchen.</p><p><strong>Inhalt:</strong> 150 g</p>",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_title": {
+   "source": "Himalaya Pasta do Zębów Gum Care 150 g – Na Dziąsła",
+   "digest": "784b7261743738d2359a3183d23aa1e2eacbaad18b32ac20fdd31d6d17f81abd",
+   "existing": "Himalaya Gum Care Zahnpasta 150 g | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

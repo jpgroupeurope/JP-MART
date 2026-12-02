@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12249533415688",
+ "handle": "vatika-egg-protein-shampoo-400-ml",
+ "locale": "de",
+ "fields": {
+  "meta_title": {
+   "source": "Vatika Szampon Proteinowy z Jajkiem i Miodem 400 ml",
+   "digest": "93c8b70e8ac1db5d7a94fa476bb13f332728d130f10e0151d0190bc07be9e9d5",
+   "existing": "Vatika Protein Shampoo mit Ei und Honig 400 ml | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

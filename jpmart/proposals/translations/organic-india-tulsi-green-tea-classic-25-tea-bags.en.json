@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12310485664008",
+ "handle": "organic-india-tulsi-green-tea-classic-25-tea-bags",
+ "locale": "en",
+ "fields": {
+  "meta_title": {
+   "source": "Tulsi Green Tea Classic – Zielona Herbata Organic India",
+   "digest": "0c54860d2e71e5e298000e49fd2450a972ba0015a5f24a62bf7631647239704f",
+   "existing": "Organic India Tulsi Green Tea Classic | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

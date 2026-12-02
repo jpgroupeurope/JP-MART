@@ -1,0 +1,11 @@
+{"product": "haldiram-s-przekaska-aloo-bhujia-200-g", "locale": "pl", "date": "2026-10-14",
+ "metric_sources_tried": [
+  {"tool": "Ahrefs Keywords Explorer", "result": "unavailable: Insufficient plan"},
+  {"tool": "Semrush", "result": "unavailable: no API units"},
+  {"tool": "Google Search Console / Merchant Center (Windsor)", "result": "unavailable: not connected (only Meta/Instagram connected)"}],
+ "keywords": [
+  {"keyword": "Haldiram's Aloo Bhujia 200 g", "locale": "pl", "intent": "transactional", "volume": null, "kd": null, "metric_source": null, "evidence": "Exact product name; used on retailer listings found by web search 2026-10-14"},
+  {"keyword": "aloo bhujia", "locale": "pl", "intent": "commercial", "volume": null, "kd": null, "metric_source": null, "evidence": "Product-type term on all retailer listings"},
+  {"keyword": "indyjskie przekąski", "locale": "pl", "intent": "commercial", "volume": null, "kd": null, "metric_source": null, "evidence": "Category term; already used in store tags/categories (Indyjska żywność)"}],
+ "competitors": [{"name": "No Polish retailer surfaced in web search for this exact product", "url": "", "note": "Results were UAE/GCC/UK retailers; Polish marketplace check (Allegro/Amazon.pl) still needed"}],
+ "serp_observations": ["Web search 2026-10-14 returned no Polish listings for Aloo Bhujia 200 g - possible low local competition, unverified without volume data"]}

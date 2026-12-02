@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12402721292552",
+ "handle": "himalaya-complete-care-pasta-do-zebow-150-g",
+ "locale": "en",
+ "fields": {
+  "meta_description": {
+   "source": "Himalaya Complete Care 150 g – ziołowa pasta do zębów do codziennej, kompleksowej pielęgnacji jamy ustnej. Indyjska marka Himalaya.",
+   "digest": "5f8f9eadd7aaeb5001d7c8b3b46ff60610d79226773b53c8f5587b0a6783bfc3",
+   "existing": "Himalaya Complete Care 150 g – herbal toothpaste for complete everyday oral care from the Indian brand Himalaya. Shipped from Poland across Europe.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

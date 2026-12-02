@@ -1,0 +1,10 @@
+{"product": "dabur-amla-gold-olejek-do-wlosow-300-ml-amla-migdaly-i-henna", "locale": "pl", "date": "2026-10-14",
+ "metric_sources_tried": [
+  {"tool": "Ahrefs Keywords Explorer", "result": "unavailable: Insufficient plan"},
+  {"tool": "Semrush", "result": "unavailable: no API units"},
+  {"tool": "Google Search Console / Merchant Center (Windsor)", "result": "unavailable: not connected"}],
+ "keywords": [
+  {"keyword": "Dabur Amla Gold olejek do włosów 300 ml", "locale": "pl", "intent": "transactional", "volume": null, "kd": null, "metric_source": null, "evidence": "Exact product name; already the live title/SEO title"},
+  {"keyword": "olejek amla na włosy", "locale": "pl", "intent": "informational", "volume": null, "kd": null, "metric_source": null, "evidence": "Live description already links to blog post 'Olejek amla na włosy – jak stosować?'"}],
+ "competitors": [{"name": "Kaufland.pl marketplace", "url": "https://www.kaufland.pl/product/314182409/", "note": "Lists classic Dabur Amla 200 ml at 50.15 PLN (seller price, not Amla Gold 300 ml)"}],
+ "serp_observations": ["No Polish offer found for the 300 ml Gold variant on 2026-10-14; mostly foreign shops. Third-party shop lists paraffin/mineral oil among ingredients - UNVERIFIED, not added to listing; confirm on physical pack before any ingredient copy."]}

@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12402721325320",
+ "handle": "himalaya-sparkly-white-pasta-do-zebow-80-g",
+ "locale": "de",
+ "fields": {
+  "meta_description": {
+   "source": "Himalaya Sparkly White 80 g – ziołowa pasta do zębów z papainą z papai i bromelainą z ananasa, dla efektu białego uśmiechu. Indyjska marka.",
+   "digest": "41f80fd49892acf871c343fbfed4a54ebaa5b57a77fa44f1fa2df7dba73c4b82",
+   "existing": "Himalaya Sparkly White 80 g – Kräuterzahnpasta mit Papain aus Papaya und Bromelain aus Ananas für ein strahlenderes Lächeln. Versand in ganz Europa.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

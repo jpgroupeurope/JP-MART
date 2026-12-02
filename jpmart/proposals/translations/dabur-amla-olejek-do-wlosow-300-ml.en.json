@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12402721390856",
+ "handle": "dabur-amla-olejek-do-wlosow-300-ml",
+ "locale": "en",
+ "fields": {
+  "meta_description": {
+   "source": "Dabur Amla 300 ml – klasyczny indyjski olejek do włosów z ekstraktem z amli (agrest indyjski). Do olejowania i pielęgnacji włosów.",
+   "digest": "66fec795f9ceb130933b584575fff3c308ecae35097f7a8f2f89af8290da790c",
+   "existing": "Dabur Amla 300 ml – the classic Indian hair oil with amla (Indian gooseberry) extract. For hair oiling and scalp massage. Shipped from Poland across Europe.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

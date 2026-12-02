@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12402720997640",
+ "handle": "dabur-pasta-do-zebow-imbir-i-mieta-100-ml",
+ "locale": "de",
+ "fields": {
+  "meta_description": {
+   "source": "Dabur pasta do zębów z imbirem i miętą 100 ml – rozgrzewający imbir i chłodząca mięta w ziołowej, ajurwedyjskiej recepturze. Świeży oddech.",
+   "digest": "6332dc493210bf569278407db7fa95f8fce3538412018a3bf291ed32a104afd2",
+   "existing": "Dabur Zahnpasta mit Ingwer und Minze 100 ml – wärmender Ingwer und kühlende Minze in ayurvedischer Kräuterrezeptur. Frischer Atem. Versand in ganz Europa.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

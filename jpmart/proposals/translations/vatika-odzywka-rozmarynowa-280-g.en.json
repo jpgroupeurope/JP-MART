@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12500574470408",
+ "handle": "vatika-odzywka-rozmarynowa-280-g",
+ "locale": "en",
+ "fields": {
+  "meta_description": {
+   "source": "Vatika Naturals odżywka rozmarynowa 280 g – odżywka z ekstraktem z rozmarynu dla miękkich i łatwych do rozczesania włosów.",
+   "digest": "8314c01e6b1f8ec0b992369f4a1627b8d074f1a0c07a64a445eeafef06ac466a",
+   "existing": "Vatika Naturals rosemary conditioner 280 g – with rosemary extract for soft, easy-to-comb hair. Shipped from Poland across Europe.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

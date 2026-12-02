@@ -1,0 +1,15 @@
+{
+ "_test": "SAMPLE ONLY - never created in Shopify",
+ "brand": "Haldiram's",
+ "name_pl": "Przekąska Aloo Bhujia",
+ "product_type": "Przekąski",
+ "size": "200 g",
+ "sources": [
+  "sample input for automation test; ingredients/GTIN/origin intentionally NOT provided"
+ ],
+ "keywords": [
+  "aloo bhujia",
+  "indyjskie przekąski",
+  "haldiram's"
+ ]
+}

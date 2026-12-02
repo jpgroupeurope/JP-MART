@@ -1,0 +1,23 @@
+{
+ "resourceId": "gid://shopify/Product/12500574273800",
+ "handle": "dabur-chyawanprash-500-g",
+ "locale": "de",
+ "fields": {
+  "meta_title": {
+   "source": "Dabur Chyawanprash 500 g – Ajurwedyjska Pasta z Amlą",
+   "digest": "207a87b9301e29c4cb9d1cdf765b3b20281521e106562dafdf34793215785a0b",
+   "existing": "Dabur Chyawanprash 500 g – Ayurveda-Paste mit Amla | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_description": {
+   "source": "Dabur Chyawanprash 500 g – tradycyjna ajurwedyjska pasta ziołowa z amli, miodu i ponad 40 ziół i przypraw. Mniejszy słoik.",
+   "digest": "f0ee98e9d06f81f0753189a7f7e1c744ed2aa86dc253ee9a76aadb6307945968",
+   "existing": "Dabur Chyawanprash 500 g – traditionelle ayurvedische Kräuterpaste mit Amla, Honig, Kräutern und Gewürzen. Kleines Glas. Versand in ganz Europa.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

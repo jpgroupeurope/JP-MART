@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12310480617736",
+ "handle": "organic-india-tulsi-ginger-loose-leaf-tea-100g",
+ "locale": "en",
+ "fields": {
+  "meta_title": {
+   "source": "Herbata Tulsi z Imbirem Liściasta 100 g – Organic India",
+   "digest": "8830c4541dff706834920adc9c4bb59e0fd10dd13523a062d76d67ae3353f0da",
+   "existing": "Organic India Tulsi Ginger Loose Leaf Tea 100 g | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

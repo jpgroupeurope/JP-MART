@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12210807832840",
+ "handle": "vatika-multivitamin-almond-hair-oil-200-ml",
+ "locale": "en",
+ "fields": {
+  "meta_title": {
+   "source": "Vatika Olejek Migdałowy do Włosów 200 ml – Olejowanie",
+   "digest": "2f8961f297bc15baef0ba53fc6590ce01fd5963d79997a275bc17c94a3846309",
+   "existing": "Dabur Vatika Almond Hair Oil 200 ml | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12310488711432",
+ "handle": "organic-india-tulsi-green-tea-lemon-ginger-25-bags",
+ "locale": "de",
+ "fields": {
+  "meta_title": {
+   "source": "Zielona Herbata Tulsi Cytryna i Imbir Organic India",
+   "digest": "1ae19286e87b061bea41d6598223744201416b4cb4b14fe61a608ffceff33477",
+   "existing": "Organic India Tulsi Grüntee Zitrone Ingwer | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

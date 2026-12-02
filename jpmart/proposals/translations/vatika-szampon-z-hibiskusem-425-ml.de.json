@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12500623229192",
+ "handle": "vatika-szampon-z-hibiskusem-425-ml",
+ "locale": "de",
+ "fields": {
+  "meta_description": {
+   "source": "Vatika szampon z hibiskusem 425 ml – regeneracja i nawilżenie włosów z ekstraktem z kwiatu hibiskusa. Indyjska marka Vatika.",
+   "digest": "28dc9cb3927c7cabec9408d3a9071e10f805b7c70d618fc8febe609bc225a693",
+   "existing": "Vatika Hibiskus Shampoo 425 ml – Reparatur und Feuchtigkeit mit Hibiskusblütenextrakt. Versand in ganz Europa.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

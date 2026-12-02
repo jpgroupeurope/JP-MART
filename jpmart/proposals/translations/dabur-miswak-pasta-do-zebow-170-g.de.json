@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12402721194248",
+ "handle": "dabur-miswak-pasta-do-zebow-170-g",
+ "locale": "de",
+ "fields": {
+  "meta_description": {
+   "source": "Dabur Miswak 170 g – ziołowa pasta do zębów z ekstraktem z miswaka (Salvadora persica), tradycyjnej rośliny do higieny jamy ustnej. Duża tubka.",
+   "digest": "a38b0f1f6d3c88278fe538d811e7f374f54f1ada4efa28c12a0f97446c399da5",
+   "existing": "Dabur Miswak 170 g – Kräuterzahnpasta mit Miswak-Extrakt (Salvadora persica), einer traditionellen Pflanze der Mundhygiene. Große Tube. Versand in ganz Europa.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

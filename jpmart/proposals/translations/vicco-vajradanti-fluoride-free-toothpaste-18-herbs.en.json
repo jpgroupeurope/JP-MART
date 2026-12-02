@@ -1,0 +1,31 @@
+{
+ "resourceId": "gid://shopify/Product/12213894676744",
+ "handle": "vicco-vajradanti-fluoride-free-toothpaste-18-herbs",
+ "locale": "en",
+ "fields": {
+  "body_html": {
+   "source": "<p><strong>Vicco Vajradanti</strong> to klasyczna indyjska pasta do zębów <strong>bez fluoru</strong>, oparta na recepturze z <strong>18 ziół</strong> stosowanych w tradycji ajurwedy. Marka Vicco produkuje ją w Indiach od dziesięcioleci.</p><h2>Dlaczego Vicco Vajradanti?</h2><ul>\n<li>\n<strong>Bez fluoru</strong> – dla osób, które wybierają ziołowe receptury.</li>\n<li>\n<strong>18 ziół</strong> w jednej paście – tradycyjna ajurwedyjska pielęgnacja zębów i dziąseł.</li>\n<li>\n<strong>Oryginalny produkt z Indii</strong> w fabrycznym opakowaniu, wysyłany z Polski.</li>\n</ul><h2>Smak</h2><p>Ziołowy, lekko gorzkawy – typowy dla tradycyjnych indyjskich past. Inny niż miętowe pasty z drogerii.</p><h2>Jak stosować?</h2><p>Nałóż niewielką ilość pasty na szczoteczkę, szczotkuj 2–3 minuty i wypłucz usta. Stosuj zgodnie z opakowaniem. Nie połykać. Pełny skład znajdziesz na opakowaniu.</p><h2>Najczęstsze pytania</h2><h3>Czy Vicco Vajradanti ma fluor?</h3><p>Nie – to pasta bez fluoru. Porównaj ją z innymi: <a href=\"/collections/pasty-do-zebow-bez-fluoru\">pasty do zębów bez fluoru</a> (Dabur Red, Dabur z czarnuszką).</p><h3>Szukasz innych past ziołowych?</h3><p>Zobacz <a href=\"/collections/oral-care\">wszystkie ziołowe pasty do zębów</a> lub poradnik <a href=\"/blogs/news/pasta-do-zebow-dabur-ktora-wybrac\">Pasta do zębów Dabur – którą wybrać?</a></p>",
+   "digest": "f42e7914b3d4f1797e003262bfe723b275edc4d44bd2e7e9d67a4d3098764093",
+   "existing": "<p>Vicco Vajradanti brings traditional herbal wisdom to your daily oral care. This <strong>fluoride-free</strong> toothpaste harnesses the power of <strong>18 carefully selected herbs</strong>, offering a natural approach to dental hygiene without artificial additives.</p><p>Ideal for everyday brushing, Vajradanti provides gentle yet effective cleaning while maintaining a holistic philosophy toward mouth health. Its time-tested botanical ingredients make it a thoughtful choice for those seeking fluoride-free alternatives.</p><p>Perfect for families who prioritise natural dental care – trusted by generations following the Ayurvedic herbal tradition.</p>",
+   "status": "outdated",
+   "proposed": "<p><strong>Vicco Vajradanti</strong> is a classic Indian <strong>fluoride-free</strong> toothpaste based on a recipe of <strong>18 herbs</strong> used in the ayurvedic tradition. The Vicco brand has made it in India for decades.</p><h2>Why Vicco Vajradanti?</h2><ul><li><strong>Fluoride-free</strong> – for those who choose herbal formulas.</li><li><strong>18 herbs</strong> in one paste – traditional ayurvedic care for teeth and gums.</li><li><strong>Original product from India</strong> in its factory packaging, shipped from Poland.</li></ul><h2>Taste</h2><p>Herbal, slightly bitter – typical of traditional Indian pastes. Different from the mint pastes sold in drugstores.</p><h2>How to use</h2><p>Apply a small amount to your toothbrush, brush for 2–3 minutes and rinse. Use as directed on the packaging. Do not swallow. See the packaging for the full ingredient list.</p><h2>FAQ</h2><h3>Does Vicco Vajradanti contain fluoride?</h3><p>No – it is a fluoride-free toothpaste. Compare it with others: <a href=\"/collections/pasty-do-zebow-bez-fluoru\">fluoride-free toothpastes</a> (Dabur Red, Dabur Black Seed).</p><h3>Looking for other herbal toothpastes?</h3><p>See <a href=\"/collections/oral-care\">all herbal toothpastes</a> or the guide <a href=\"/blogs/news/pasta-do-zebow-dabur-ktora-wybrac\">Dabur toothpaste – which one to choose?</a></p>",
+   "approved": false
+  },
+  "meta_title": {
+   "source": "Vicco Vajradanti – Pasta do Zębów bez Fluoru | JP MART",
+   "digest": "00a2ea004e2b40327635dc826d75531bc72143f6fe2cab3fafebcfcddba8f55d",
+   "existing": "Vicco Vajradanti Toothpaste 18 Herbs, Fluoride-Free | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_description": {
+   "source": "Vicco Vajradanti – ajurwedyjska pasta do zębów z 18 ziołami, bez fluoru. Tradycyjna receptura do codziennej pielęgnacji zębów i dziąseł. Wysyłka w Polsce.",
+   "digest": "324121ef2d40f680d221d2266dacdbd5c9c0c16afaf85314ce512b2eac840fee",
+   "existing": "Vicco Vajradanti toothpaste with 18 Ayurvedic herbs, fluoride-free. Natural gum care. Delivery across Europe – order now at JP MART.",
+   "status": "outdated",
+   "proposed": "Vicco Vajradanti – ayurvedic toothpaste with 18 herbs, fluoride-free. Traditional recipe for daily tooth and gum care. Shipping within Poland.",
+   "approved": false
+  }
+ }
+}

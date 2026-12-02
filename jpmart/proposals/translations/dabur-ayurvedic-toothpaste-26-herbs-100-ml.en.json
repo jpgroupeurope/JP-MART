@@ -1,0 +1,15 @@
+{
+ "resourceId": "gid://shopify/Product/12210601558280",
+ "handle": "dabur-ayurvedic-toothpaste-26-herbs-100-ml",
+ "locale": "en",
+ "fields": {
+  "meta_title": {
+   "source": "Dabur Pasta do Zębów z 26 Ziołami 100 ml – Ajurweda",
+   "digest": "6124fea0186e45296f5d40d16eb71d7e925b7c732843ed62c58777b66e581723",
+   "existing": "Dabur Toothpaste with 26 Herbs 100 ml – Ayurveda | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "resourceId": "gid://shopify/Product/12306212847880",
+ "handle": "zestaw-3-past-do-zebow-dabur-wegiel-neem-i-26-ziol",
+ "locale": "de",
+ "fields": {
+  "body_html": {
+   "source": "<p>Trzy najpopularniejsze pasty ajurwedyjskie <strong>Dabur</strong> w jednym zestawie – <strong>taniej niż osobno</strong>.</p><h2>Co zawiera zestaw?</h2><ul>\n<li>\n<strong><a href=\"/products/dabur-activated-charcoal-toothpaste-with-organic-pepper-ginger\">Dabur z węglem aktywnym, pieprzem i imbirem 100 ml</a></strong> – na biel zębów.</li>\n<li>\n<strong>Dabur z neem 100 ml</strong> – ziołowa pielęgnacja zębów i dziąseł.</li>\n<li>\n<strong>Dabur ajurwedyjska z 26 ziołami 100 ml</strong> – kompleksowa pielęgnacja jamy ustnej.</li>\n</ul><p>Idealny zestaw na start – wypróbuj trzy różne receptury i wybierz swoją ulubioną. Wystarcza na kilka miesięcy.</p><h2>Jak stosować?</h2><p>Nałóż niewielką ilość pasty na szczoteczkę, szczotkuj zęby 2–3 minuty i wypłucz usta. Stosuj zgodnie z opakowaniem. Nie połykać. Przechowywać w miejscu niedostępnym dla dzieci.</p><h2>Najczęstsze pytania</h2><h3>Czy zestaw jest tańszy niż pasty kupione osobno?</h3><p>Tak, cena zestawu jest niższa niż suma cen trzech past kupionych pojedynczo.</p><h3>Którą pastę Dabur wybrać?</h3><p>Zobacz nasz <a href=\"/blogs/news/pasta-do-zebow-dabur-ktora-wybrac\">poradnik porównawczy</a> i wszystkie <a href=\"/collections/oral-care\">pasty do zębów</a>.</p>",
+   "digest": "6f9d9a6d2338b19e94697382d18ba39bed4493f8ee5b09eef07d3d2c20e345e7",
+   "existing": "<p>Die drei beliebtesten ayurvedischen Zahnpasten von Dabur in einem Set – günstiger als einzeln.</p><ul><li><strong>Dabur mit Aktivkohle, Pfeffer & Ingwer 100 ml</strong> – natürliche Aufhellung</li><li><strong>Dabur Neem 100 ml</strong> – antibakterieller Zahnfleischschutz</li><li><strong>Dabur Ayurvedisch mit 26 Kräutern 100 ml</strong> – umfassende Mundpflege</li></ul><p>Das ideale Einsteiger-Set – probieren Sie drei verschiedene Rezepturen und finden Sie Ihren Favoriten. Reicht mehrere Monate für die ganze Familie.</p>",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_title": {
+   "source": "Zestaw 3 Past do Zębów Dabur – Węgiel, Neem, 26 Ziół",
+   "digest": "310831e26651b35f56cb9b6698d95b951546d38e9abfd18118055f20abe76b87",
+   "existing": "Dabur Zahnpasta 3er-Set – Aktivkohle, Neem, 26 Kräuter | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_description": {
+   "source": "Zestaw 3 ajurwedyjskich past Dabur: węgiel aktywny, Neem i 26 ziół. Taniej niż osobno. Wysyłka do Polski i całej UE z JP MART.",
+   "digest": "f61664696c34c31159e35a6b868c4d715e89394bf2e5945ce56edb191acea19a",
+   "existing": "3er-Set ayurvedischer Dabur Zahnpasten: Aktivkohle, Neem und 26 Kräuter. Günstiger als einzeln! Versand in ganz Europa von JP MART.",
+   "status": "outdated",
+   "proposed": "Set aus 3 ayurvedischen Dabur-Zahnpasten: Aktivkohle, Neem und 26 Kräuter. Günstiger als einzeln. Versand nach Polen und in die ganze EU von JP MART.",
+   "approved": false
+  }
+ }
+}

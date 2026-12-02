@@ -1,0 +1,23 @@
+{
+ "resourceId": "gid://shopify/Product/12402721685768",
+ "handle": "vatika-szampon-arganowy-400-ml",
+ "locale": "en",
+ "fields": {
+  "meta_title": {
+   "source": "Vatika Szampon Arganowy 400 ml – z Olejem Arganowym",
+   "digest": "b5149c6b1af140986efcfe40422887ac2c3cf9afa8ddf29f5aba39eaf344b6e6",
+   "existing": "Vatika Argan Shampoo 400 ml – with Argan Oil | JP MART",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  },
+  "meta_description": {
+   "source": "Vatika szampon arganowy 400 ml – szampon z olejem arganowym do włosów suchych i matowych. Miękkość i blask. Indyjska marka Vatika.",
+   "digest": "b02f9b562b452418d37152927604de44eee87fd895cb782117e1c1b62a0b6ff7",
+   "existing": "Vatika argan shampoo 400 ml – shampoo with argan oil for dry, dull hair. Softness and shine. Indian brand Vatika. Shipped from Poland across Europe.",
+   "status": "outdated",
+   "proposed": null,
+   "approved": false
+  }
+ }
+}
